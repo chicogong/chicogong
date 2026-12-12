@@ -8,7 +8,9 @@
   </p>
 
   <p>
-    🌐 <b>Website</b>: <a href="https://chico.aimake.cc">chico.aimake.cc</a>
+    🌐 <b>Website</b>: <a href="https://chico.aimake.cc">chico.aimake.cc</a> ·
+    ✍️ <b>Blog</b>: <a href="https://blog.aimake.cc">blog.aimake.cc</a> ·
+    🧩 <b>Products</b>: <a href="https://products.aimake.cc">products.aimake.cc</a>
   </p>
 
   <p align="center">
@@ -76,12 +78,22 @@
 
 <br/>
 
-## 📖 Featured Open-Source Book
+## 🚀 Featured Open-Source Projects & Book
 
-### [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)
+### 🧭 [WorkDeck](https://github.com/chicogong/workdeck) — Local-First Multi-Agent Command Deck (`v1.0.0`)
+> 纯本地、Markdown 驱动的多 Agent 可视化指挥台：一个人带起一支超级 AI 团队。支持远程指挥任意 AI 写入想法、MCP / CLI 原子领取（兼容 Codex、Claude Code、OpenCode、Gemini CLI、T3 Code、Orca）、原生 macOS + Web 全局大盘盯盘，以及带证据与体验步骤的一键验收闭环。
+>
+> 🌐 **产品主页**：[products.aimake.cc/workdeck](https://products.aimake.cc/workdeck/) ｜ 💻 **GitHub 仓库**：[chicogong/workdeck](https://github.com/chicogong/workdeck) ｜ 🤖 **AI 一键安装**：[INSTALL_BY_AI.md](https://github.com/chicogong/workdeck/blob/main/INSTALL_BY_AI.md)
+
+### 🎨 [Aimake Studio (爱创工坊)](https://github.com/chicogong/aimake-studio) — Local-First Multimodal Content Studio
+> 一次 Markdown 创作，同时输出 3x 高清卡片、公众号排版 HTML、PDF、PPTX 与 60fps 宣传视频，内置 36 套参数化设计模板与 AI Co-Pilot。
+>
+> 🌐 **产品主页**：[aimake.cc](https://aimake.cc/) ｜ 💻 **GitHub 仓库**：[chicogong/aimake-studio](https://github.com/chicogong/aimake-studio)
+
+### 📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)
 > 一本免费开源的中文图解教程：拆开循环、上下文、工具边界与故障恢复，看清 Agent 怎样把事做成。对标《算法图解》，系统拆解 16+ 工业级开源框架（Pi、Codex、Letta、Hermes、Mem0、OpenHands 等），包含 40 组原创手绘 Excalidraw 矢量架构图与 6 组零外部依赖本地/浏览器交互实验台。
 >
-> 🌐 **在线阅读**：[https://books.aimake.cc/](https://books.aimake.cc/) ｜ 💻 **GitHub 仓库**：[chicogong/agent-systems](https://github.com/chicogong/agent-systems)
+> 🌐 **在线阅读**：[books.aimake.cc](https://books.aimake.cc/) ｜ 💻 **GitHub 仓库**：[chicogong/agent-systems](https://github.com/chicogong/agent-systems)
 
 <br/>
 
