@@ -1,4 +1,6 @@
 <div align="center">
+  <p><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></p>
+
   <img src="./assets/header.png" alt="Hello! I'm Chico" width="500" />
   <h3 style="margin-top: 0;">Senior AI Backend Engineer · Conversational AI &amp; Real-Time Audio Infrastructure</h3>
 
@@ -8,9 +10,10 @@
   </p>
 
   <p>
-    🌐 <b>Portfolio</b>: <a href="https://chico.aimake.cc">chico.aimake.cc</a> ·
-    🎙️ <b>VoxFlow</b>: <a href="https://voxflow.aimake.cc">voxflow.aimake.cc</a> ·
-    🧩 <b>Products</b>: <a href="https://products.aimake.cc">products.aimake.cc</a>
+    🌐 <b>Portfolio</b> (<a href="https://chico.aimake.cc">chico.aimake.cc</a>) ·
+    🎨 <b>Aimake Studio</b> (<a href="https://aimake.cc">aimake.cc</a>) ·
+    🧩 <b>Products</b> (<a href="https://products.aimake.cc">products.aimake.cc</a>) ·
+    ✍️ <b>Blog</b> (<a href="https://blog.aimake.cc">blog.aimake.cc</a>)
   </p>
 
   <p align="center">
@@ -48,10 +51,10 @@
         <img src="https://img.shields.io/badge/Cloud_Config/Canary-FF6F00?style=flat-square&logo=cloudflare&logoColor=white" />
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/Observability/OTel-E6522C?style=flat-square&logo=opentelemetry&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/OTel/Prometheus-E6522C?style=flat-square&logo=opentelemetry&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/Sentry/Axiom-362D59?style=flat-square&logo=sentry&logoColor=white" /><br/>
         <img src="https://img.shields.io/badge/24x7_Auto_Inspection-2088FF?style=flat-square&logo=prometheus&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/MCP/A2A_Agents-6B7280?style=flat-square&logo=openai&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/AI--Native_DevOps-1C1C1C?style=flat-square&logo=githubactions&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP/A2A_Agents-6B7280?style=flat-square&logo=openai&logoColor=white" />
       </td>
     </tr>
   </table>
@@ -59,7 +62,17 @@
   <br/>
 
   <p align="center">
-    <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go,py,cpp,ts,docker,kubernetes,mysql,redis,elasticsearch,kafka,nginx,prometheus,githubactions,cloudflare&perline=7" /></a>
+    <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go,py,cpp,ts,docker,kubernetes,mysql,redis,elasticsearch,kafka,nginx,prometheus,githubactions,cloudflare,vercel,supabase&perline=8" /></a>
+  </p>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+    <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+    <img src="https://img.shields.io/badge/Tencent_Cloud-0052D9?style=flat-square&logo=tencentqq&logoColor=white" alt="Tencent Cloud" />
+    <img src="https://img.shields.io/badge/Fly.io-24175B?style=flat-square&logo=flydotio&logoColor=white" alt="Fly.io" />
+    <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+    <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" />
+    <img src="https://img.shields.io/badge/Axiom-000000?style=flat-square&logoColor=white" alt="Axiom" />
   </p>
 
   <p align="center">
@@ -75,10 +88,10 @@
 
 ## 🚀 Featured Products & Open Source
 
-- **🎙️ [VoxFlow Studio](https://voxflow.aimake.cc/)** — Real-time voice AI workbench for creators and developers (streaming TTS, voice cloning, speech isolation, and MCP / API workflows).
+- **🗂️ [WorkDeck (`v1.1.0`)](https://products.aimake.cc/workdeck/)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows ([`chicogong/workdeck`](https://github.com/chicogong/workdeck)).
+- **🎨 [Aimake Studio](https://aimake.cc/)** — Local-first multimodal content studio: write once in Markdown and publish polished cards, articles, slides, and promo videos ([`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)).
 - **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting 16+ production Agent frameworks with 40 Excalidraw diagrams and 6 zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
-- **🗂️ [WorkDeck](https://github.com/chicogong/workdeck)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows.
-- **🧩 [Products Hub](https://products.aimake.cc/)** — Collection of indie tools and experiments across voice AI, local-first creation, and personal productivity.
+- **🧩 [Products Hub](https://products.aimake.cc/)** — Home of VoxFlow and other voice AI and productivity tools, plus indie experiments.
 
 <br/>
 
