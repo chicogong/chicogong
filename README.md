@@ -88,7 +88,7 @@
 
 ## 🚀 Featured Products & Open Source
 
-- **🗂️ [WorkDeck (`v1.1.0`)](https://products.aimake.cc/workdeck/)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows ([`chicogong/workdeck`](https://github.com/chicogong/workdeck)).
+- **🗂️ [WorkDeck](https://products.aimake.cc/workdeck/)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows ([`chicogong/workdeck`](https://github.com/chicogong/workdeck)).
 - **🎨 [Aimake Studio](https://aimake.cc/)** — Local-first multimodal content studio: write once in Markdown and publish polished cards, articles, slides, and promo videos ([`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)).
 - **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting 16+ production Agent frameworks with 40 Excalidraw diagrams and 6 zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
 - **🧩 [Products Hub](https://products.aimake.cc/)** — Home of VoxFlow and other voice AI and productivity tools, plus indie experiments.
