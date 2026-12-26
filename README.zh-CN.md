@@ -17,7 +17,7 @@
   </p>
 
   <p align="center">
-    <a href="mailto:ghr7719@gmail.com"><img src="https://img.shields.io/badge/Email-ghr7719%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://x.com/chicogong"><img src="https://img.shields.io/badge/X-@chicogong-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a> <a href="https://github.com/chicogong"><img src="https://img.shields.io/badge/GitHub-chicogong-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/chicogong"><img src="https://img.shields.io/badge/LinkedIn-chicogong-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:ghr7719@gmail.com"><img src="https://img.shields.io/badge/Email-ghr7719%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://x.com/chicogong"><img src="https://img.shields.io/badge/@chicogong-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a> <a href="https://github.com/chicogong"><img src="https://img.shields.io/badge/GitHub-chicogong-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/chicogong"><img src="https://img.shields.io/badge/LinkedIn-chicogong-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
 
   <br/>
