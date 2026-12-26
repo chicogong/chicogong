@@ -2,7 +2,7 @@
   <p><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></p>
 
   <img src="./assets/header.png" alt="Hello! I'm Chico" width="500" />
-  <h3 style="margin-top: 0;">Senior AI Backend Engineer · Conversational AI &amp; Real-Time Audio Infrastructure</h3>
+  <h3 style="margin-top: 0;">Realtime Voice &amp; AI Systems Engineer · Conversational AI &amp; Real-Time Audio Infrastructure</h3>
 
   <p>
     Building production real-time voice AI over <b>WebRTC / WebSocket</b> (streaming <b>ASR → LLM → TTS</b>), <br/>
@@ -90,7 +90,7 @@
 
 - **🗂️ [WorkDeck](https://products.aimake.cc/workdeck/)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows ([`chicogong/workdeck`](https://github.com/chicogong/workdeck)).
 - **🎨 [Aimake Studio](https://aimake.cc/)** — Local-first multimodal content studio: write once in Markdown and publish polished cards, articles, slides, and promo videos ([`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)).
-- **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting 16+ production Agent frameworks with 40 Excalidraw diagrams and 6 zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
+- **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting 16+ production Agent frameworks with 52 Excalidraw diagrams and 7 zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
 - **🧩 [Products Hub](https://products.aimake.cc/)** — Home of VoxFlow and other voice AI and productivity tools, plus indie experiments.
 
 <br/>

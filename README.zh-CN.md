@@ -2,7 +2,7 @@
   <p><a href="./README.md">English</a> · <b>简体中文</b></p>
 
   <img src="./assets/header.png" alt="Hello! I'm Chico" width="500" />
-  <h3 style="margin-top: 0;">资深 AI 后端工程师 · 对话式 AI 与实时音频基础设施</h3>
+  <h3 style="margin-top: 0;">实时语音与 AI 系统工程师 · 对话式 AI 与实时音频基础设施</h3>
 
   <p>
     构建基于 <b>WebRTC / WebSocket</b> 的生产级实时语音 AI（流式 <b>ASR → LLM → TTS</b>）、<br/>
@@ -90,7 +90,7 @@
 
 - **🗂️ [WorkDeck](https://products.aimake.cc/workdeck/)** — 本地优先的开发者任务与想法工作台，把每日待办、工程知识和个人智能体工作流连接起来（[`chicogong/workdeck`](https://github.com/chicogong/workdeck)）。
 - **🎨 [Aimake Studio（爱创工坊）](https://aimake.cc/)** — 本地优先的多模态内容创作工坊：用 Markdown 写一次，即可输出精美卡片、公众号排版、幻灯片和宣传视频（[`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)）。
-- **📖 [《图解 Agent 系统》](https://books.aimake.cc/)** — 免费开源的图解教程，拆解 16+ 个工业级 Agent 框架，包含 40 组 Excalidraw 架构图和 6 组零外部依赖的交互实验台（[`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)）。
+- **📖 [《图解 Agent 系统》](https://books.aimake.cc/)** — 免费开源的图解教程，拆解 16+ 个工业级 Agent 框架，包含 52 组 Excalidraw 架构图和 7 组零外部依赖的交互实验台（[`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)）。
 - **🧩 [Products Hub（产品中心）](https://products.aimake.cc/)** — 汇集 VoxFlow 等语音 AI 与效率工具，以及各类独立开发实验。
 
 <br/>
