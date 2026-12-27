@@ -90,7 +90,7 @@
 
 - **🗂️ [WorkDeck](https://products.aimake.cc/workdeck/)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows ([`chicogong/workdeck`](https://github.com/chicogong/workdeck)).
 - **🎨 [Aimake Studio](https://aimake.cc/)** — Local-first multimodal content studio: write once in Markdown and publish polished cards, articles, slides, and promo videos ([`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)).
-- **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting 16+ production Agent frameworks with 52 Excalidraw diagrams and 7 zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
+- **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting production Agent frameworks with editable Excalidraw diagrams and zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
 - **🧩 [Products Hub](https://products.aimake.cc/)** — Home of VoxFlow and other voice AI and productivity tools, plus indie experiments.
 
 <br/>
@@ -104,17 +104,23 @@
 
 ---
 
-<div align="center">
-  <table border="0" width="100%">
-    <tr border="0">
-      <td width="65%" align="center" border="0" style="border: none;">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chicogong&theme=radical" alt="GitHub Stats" width="100%" />
-      </td>
-      <td width="35%" align="center" border="0" style="border: none;">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chicogong&theme=radical" alt="Top Languages" width="100%" />
-      </td>
-    </tr>
-  </table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chicogong/chicogong/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chicogong/chicogong/output/stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/chicogong/chicogong/output/stats-light.svg" alt="GitHub Activity" height="178" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chicogong/chicogong/output/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chicogong/chicogong/output/langs-light.svg" />
+    <img src="https://raw.githubusercontent.com/chicogong/chicogong/output/langs-light.svg" alt="Top Languages" height="178" />
+  </picture>
+</p>
 
-  <img src="https://raw.githubusercontent.com/chicogong/chicogong/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chicogong/chicogong/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chicogong/chicogong/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/chicogong/chicogong/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+  </picture>
+</p>
