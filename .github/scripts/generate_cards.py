@@ -197,7 +197,7 @@ def render_stats_svg(stats: dict, theme_name: str) -> str:
 
     metrics = [
         ("1Y Contributions", fmt_num(stats["total_contributions"])),
-        ("Public Repos", fmt_num(stats["total_repos"])),
+        ("Owned Repos", fmt_num(stats["total_repos"])),
         ("Total Stars", fmt_num(stats["total_stars"])),
         ("Merged PRs", fmt_num(stats["merged_prs"])),
     ]
