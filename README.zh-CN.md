@@ -12,8 +12,10 @@
   <p>
     🌐 <b>作品集</b> (<a href="https://chico.aimake.cc">chico.aimake.cc</a>) ·
     🎨 <b>Aimake Studio</b> (<a href="https://aimake.cc">aimake.cc</a>) ·
+    🛡️ <b>AI done</b> (<a href="https://aidone.cc">aidone.cc</a>) ·
     🧩 <b>产品</b> (<a href="https://products.aimake.cc">products.aimake.cc</a>) ·
-    ✍️ <b>博客</b> (<a href="https://blog.aimake.cc">blog.aimake.cc</a>)
+    ✍️ <b>博客</b> (<a href="https://blog.aimake.cc">blog.aimake.cc</a>) ·
+    🎙️ <b>Voice Radar</b> (<a href="https://realtime-ai.chat">realtime-ai.chat</a>)
   </p>
 
   <p align="center">
@@ -90,8 +92,12 @@
 
 - **🗂️ [WorkDeck](https://products.aimake.cc/workdeck/)** — 本地优先的开发者任务与想法工作台，把每日待办、工程知识和个人智能体工作流连接起来（[`chicogong/workdeck`](https://github.com/chicogong/workdeck)）。
 - **🎨 [Aimake Studio（爱创工坊）](https://aimake.cc/)** — 本地优先的多模态内容创作工坊：用 Markdown 写一次，即可输出精美卡片、公众号排版、幻灯片和宣传视频（[`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)）。
+- **✅ [AI done](https://aidone.cc/)** — 个人 AI 工作台与智能体协同执行系统，连接每日计划、专注工作与个人任务落地。
+- **🎙️ [Open Voice Agent](https://products.aimake.cc/open-voice-agent/)** — 开源实时语音智能体框架，面向低延迟语音对话管线、轮次控制与 WebRTC/电话集成。
 - **📖 [《图解 Agent 系统》](https://books.aimake.cc/)** — 免费开源的图解教程，拆解主流工业级 Agent 框架，配有可编辑 Excalidraw 架构图与零依赖浏览器交互实验台（[`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)）。
-- **🧩 [Products Hub（产品中心）](https://products.aimake.cc/)** — 汇集 VoxFlow 等语音 AI 与效率工具，以及各类独立开发实验。
+- **🧰 [WebUtils](https://tools.realtime-ai.chat/)** — 1,090+ 纯 HTML/CSS/JS 浏览器工具箱，零构建步骤、本地运行保护隐私（[`chicogong/html-tools`](https://github.com/chicogong/html-tools)）。
+- **📡 [Voice AI Radar](https://realtime-ai.chat/)** — 实时语音 AI 生态雷达与精选导航，持续追踪语音模型、协议与前沿项目。
+- **🧩 [Products Hub（产品中心）](https://products.aimake.cc/)** — Aimake 与 Chico Gong 的公开产品总览，汇集语音 AI、效率工具与独立开发实验。
 
 <br/>
 

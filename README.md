@@ -12,8 +12,10 @@
   <p>
     🌐 <b>Portfolio</b> (<a href="https://chico.aimake.cc">chico.aimake.cc</a>) ·
     🎨 <b>Aimake Studio</b> (<a href="https://aimake.cc">aimake.cc</a>) ·
+    🛡️ <b>AI done</b> (<a href="https://aidone.cc">aidone.cc</a>) ·
     🧩 <b>Products</b> (<a href="https://products.aimake.cc">products.aimake.cc</a>) ·
-    ✍️ <b>Blog</b> (<a href="https://blog.aimake.cc">blog.aimake.cc</a>)
+    ✍️ <b>Blog</b> (<a href="https://blog.aimake.cc">blog.aimake.cc</a>) ·
+    🎙️ <b>Voice Radar</b> (<a href="https://realtime-ai.chat">realtime-ai.chat</a>)
   </p>
 
   <p align="center">
@@ -90,8 +92,12 @@
 
 - **🗂️ [WorkDeck](https://products.aimake.cc/workdeck/)** — Local-first developer task and idea workspace connecting daily TODOs, engineering knowledge, and Personal Agent workflows ([`chicogong/workdeck`](https://github.com/chicogong/workdeck)).
 - **🎨 [Aimake Studio](https://aimake.cc/)** — Local-first multimodal content studio: write once in Markdown and publish polished cards, articles, slides, and promo videos ([`chicogong/aimake-studio`](https://github.com/chicogong/aimake-studio)).
+- **✅ [AI done](https://aidone.cc/)** — Personal AI workspace and agent-assisted daily execution system for planning, focus, and getting things done.
+- **🎙️ [Open Voice Agent](https://products.aimake.cc/open-voice-agent/)** — Open-source real-time voice agent framework for low-latency speech-to-speech pipelines, turn-taking, and telephony/WebRTC integration.
 - **📖 [《图解 Agent 系统》 (Illustrated Agent Systems)](https://books.aimake.cc/)** — Free open-source illustrated book dissecting production Agent frameworks with editable Excalidraw diagrams and zero-dependency interactive labs ([`chicogong/agent-systems`](https://github.com/chicogong/agent-systems)).
-- **🧩 [Products Hub](https://products.aimake.cc/)** — Home of VoxFlow and other voice AI and productivity tools, plus indie experiments.
+- **🧰 [WebUtils](https://tools.realtime-ai.chat/)** — 1,090+ pure HTML/CSS/JS browser utilities with zero build step and local-first privacy ([`chicogong/html-tools`](https://github.com/chicogong/html-tools)).
+- **📡 [Voice AI Radar](https://realtime-ai.chat/)** — Live radar and curated index tracking real-time voice AI models, protocols, and ecosystem releases.
+- **🧩 [Products Hub](https://products.aimake.cc/)** — Unified directory of Aimake & Chico Gong public products, voice AI tools, and indie experiments.
 
 <br/>
 
